@@ -13,6 +13,7 @@ Scripts and add-ins for [Autodesk Fusion](https://www.autodesk.com/products/fusi
 | [Restart Add-Ins](#restart-add-ins) | Add-in | `add-ins/RestartAddIns/addin` |
 | [Step File Body Combiner](#step-file-body-combiner) | Script | `scripts/Step-File-Body-Combiner` |
 | [Renamer](#renamer) | Script | `scripts/Renamer` |
+| [Export All](#export-all) | Script | `scripts/Export-All` |
 
 ## Install
 
@@ -157,6 +158,16 @@ Renames the selected bodies and sketches to `base_1`, `base_2`, and so on, in se
 This is for sets of bodies that only need a short, ordered name, such as letter bodies in a 3D print that you select again in a slicer to change color.
 
 **Folder:** `scripts/Renamer`
+
+---
+
+## Export All
+
+Exports designs from every hub. It asks you to enter `f3d`, `stp`, or `both`, then whether to export every project or only the project numbers you enter. Files go into the same hub, project, and folder path the design has in Fusion. Files already in that folder are left alone, so a cancelled run can be started again. Drawings and other cloud files are logged and skipped. Problems are counted and written to `errors.log` and `output.log` in the folder you pick. `output.log` also records the rest of the run.
+
+Fusion stays busy while the script runs, because each design has to open on the main thread. Cancel from the progress dialog.
+
+**Folder:** `scripts/Export-All`
 
 ---
 
