@@ -1,0 +1,7 @@
+scripts:
+  "Install Deps":
+    command: "cmd.exe /d /c \".vscode\\install_all_dependencies.bat\""
+    color: "#8fbce1"
+  "Build All Add-Ins":
+    command: "cmd.exe /d /c \".vscode\\build_all_addins.bat\""
+    color: "#c49816"
