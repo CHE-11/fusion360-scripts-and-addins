@@ -1,0 +1,8 @@
+"Install Deps for All":
+  command: "cmd.exe /d /c call \"${workspaceFolder}\\.vscode\\install_all_dependencies.bat\""
+  color: "#8fbce1"
+
+"Build All Add-Ins":
+  command: "cmd.exe /d /c call \"${workspaceFolder}\\.vscode\\build_all_addins.bat\""
+  color: "#c49816"
+  group: {"kind":"build","isDefault":true}
